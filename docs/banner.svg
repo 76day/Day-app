@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="40" y1="0" x2="1160" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07111F"/>
+      <stop offset="0.55" stop-color="#0B1B33"/>
+      <stop offset="1" stop-color="#102A43"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientTransform="translate(150 60) rotate(45) scale(340 260)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetGlow" cx="0" cy="0" r="1" gradientTransform="translate(980 270) rotate(-135) scale(360 280)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="88" y1="92" x2="560" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#BAE6FD"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="27" stroke="#FFFFFF" stroke-opacity="0.10"/>
+
+  <ellipse cx="150" cy="40" rx="340" ry="220" fill="url(#cyanGlow)"/>
+  <ellipse cx="1040" cy="300" rx="360" ry="240" fill="url(#violetGlow)"/>
+
+  <g opacity="0.55">
+    <circle cx="1035" cy="66" r="2.5" fill="#67E8F9"/>
+    <circle cx="1080" cy="88" r="1.8" fill="#FFFFFF"/>
+    <circle cx="1118" cy="60" r="2.2" fill="#A5B4FC"/>
+    <circle cx="1060" cy="118" r="1.5" fill="#FFFFFF"/>
+  </g>
+
+  <rect x="48" y="38" width="1104" height="244" rx="24" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.10"/>
+
+  <g>
+    <rect x="88" y="74" width="52" height="6" rx="3" fill="url(#accent)"/>
+    <text x="88" y="142" fill="url(#title)" font-family="Inter, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-1.5">ДНЕВНИК</text>
+    <text x="424" y="142" fill="#67E8F9" font-family="Inter, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-1.5">5.0</text>
+    <text x="88" y="190" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="500">Android-дневник на Kotlin и Jetpack Compose</text>
+  </g>
+
+  <g font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">
+    <rect x="88" y="222" width="132" height="34" rx="17" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.28"/>
+    <text x="108" y="244">Расписание</text>
+
+    <rect x="230" y="222" width="70" height="34" rx="17" fill="#8B5CF6" fill-opacity="0.14" stroke="#8B5CF6" stroke-opacity="0.30"/>
+    <text x="250" y="244">ДЗ</text>
+
+    <rect x="310" y="222" width="104" height="34" rx="17" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.28"/>
+    <text x="330" y="244">Виджеты</text>
+
+    <rect x="424" y="222" width="92" height="34" rx="17" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.28"/>
+    <text x="444" y="244">AI-чат</text>
+
+    <rect x="526" y="222" width="70" height="34" rx="17" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.28"/>
+    <text x="548" y="244">ГДЗ</text>
+  </g>
+
+  <g opacity="0.96">
+    <rect x="905" y="52" width="198" height="216" rx="30" fill="#08111F" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <rect x="916" y="64" width="176" height="192" rx="22" fill="#0D1B2D"/>
+
+    <rect x="932" y="82" width="76" height="8" rx="4" fill="#67E8F9" fill-opacity="0.9"/>
+    <rect x="932" y="100" width="144" height="50" rx="14" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="946" y="114" width="64" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.55"/>
+    <rect x="946" y="128" width="96" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.22"/>
+
+    <rect x="932" y="160" width="144" height="36" rx="12" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <rect x="946" y="172" width="42" height="5" rx="2.5" fill="#A5B4FC" fill-opacity="0.8"/>
+    <rect x="946" y="183" width="72" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.18"/>
+
+    <rect x="932" y="206" width="144" height="34" rx="17" fill="#0EA5E9" fill-opacity="0.18" stroke="#38BDF8" stroke-opacity="0.24"/>
+    <circle cx="954" cy="223" r="7" fill="#38BDF8" fill-opacity="0.85"/>
+    <rect x="970" y="220" width="54" height="5" rx="2.5" fill="#E0F2FE" fill-opacity="0.8"/>
+    <rect x="1031" y="220" width="22" height="5" rx="2.5" fill="#E0F2FE" fill-opacity="0.35"/>
+  </g>
+
+  <g filter="url(#softGlow)" opacity="0.35">
+    <rect x="948" y="72" width="70" height="70" rx="24" fill="#22D3EE" fill-opacity="0.45"/>
+  </g>
+</svg>
