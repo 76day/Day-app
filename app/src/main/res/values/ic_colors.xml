@@ -1,0 +1,8 @@
+<resources>
+    <color name="ic_bg_sunset">#E5484D</color>
+    <color name="ic_bg_forest">#2D6A4A</color>
+    <color name="ic_bg_violet">#6D3FD0</color>
+    <color name="ic_bg_night">#15132E</color>
+    <color name="ic_bg_graphite">#1A1A1C</color>
+    <color name="ic_bg_amber">#B45309</color>
+</resources>

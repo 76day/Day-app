@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Дневник</string>
+    <string name="widget_today">Дневник: сегодня</string>
+    <string name="widget_today_desc">Расписание на сегодня или ближайший учебный день</string>
+    <string name="widget_next">Дневник: следующий урок</string>
+    <string name="widget_next_desc">Текущий или следующий урок и время до него</string>
+    <string name="widget_tasks">Дневник: задания</string>
+    <string name="widget_tasks_desc">Невыполненные домашние задания</string>
+    <string name="widget_week">Дневник: неделя</string>
+    <string name="widget_week_desc">Пять дней недели с количеством уроков</string>
+</resources>

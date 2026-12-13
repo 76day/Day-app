@@ -1,0 +1,28 @@
+# Baseline profile: перечень горячих методов старта и прокрутки, чтобы они компилировались заранее.
+# AGP собирает этот файл в бинарный профиль при release-сборке; profileinstaller ставит его на устройство.
+HSPLcom/xexqq/diary/MainActivity;->**(**)**
+HSPLcom/xexqq/diary/MainActivityKt;->**(**)**
+HSPLcom/xexqq/diary/ThemeKt;->**(**)**
+HSPLcom/xexqq/diary/ScheduleKt;->**(**)**
+HSPLcom/xexqq/diary/ScheduleEditorKt;->**(**)**
+HSPLcom/xexqq/diary/CalendarScreenKt;->**(**)**
+HSPLcom/xexqq/diary/HolidaysKt;->**(**)**
+HSPLcom/xexqq/diary/ScreensKt;->**(**)**
+HSPLcom/xexqq/diary/ReaderKt;->**(**)**
+HSPLcom/xexqq/diary/ReaderKt$*;->**(**)**
+HSPLcom/xexqq/diary/ZoomState;->**(**)**
+HSPLcom/xexqq/diary/PdfDoc;->**(**)**
+HSPLcom/xexqq/diary/ChatScreenKt;->**(**)**
+HSPLcom/xexqq/diary/ChatMarkdownKt;->**(**)**
+HSPLcom/xexqq/diary/ChatController;->**(**)**
+HSPLcom/xexqq/diary/Store;->**(**)**
+HSPLcom/xexqq/diary/core/**;->**(**)**
+Landroidx/compose/runtime/**;
+Landroidx/compose/ui/**;
+Landroidx/compose/foundation/**;
+Landroidx/compose/animation/**;
+HSPLandroidx/compose/runtime/**;->**(**)**
+HSPLandroidx/compose/ui/**;->**(**)**
+HSPLandroidx/compose/foundation/**;->**(**)**
+HSPLandroidx/compose/foundation/lazy/**;->**(**)**
+HSPLandroidx/compose/animation/**;->**(**)**
